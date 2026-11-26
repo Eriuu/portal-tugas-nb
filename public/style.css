@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-cream: #FBF6EE;
+  --sidebar-sage: #A6D1B8;
+  --card-yellow: #F3C34D;
+  --card-purple: #E9A8F2;
+  --card-white: #FFFFFF;
+  --ink-black: #18181B;
+  --border-hard: 2px solid var(--ink-black);
+  --shadow-hard: 4px 4px 0px var(--ink-black);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+body {
+  background-color: #70C4E8; /* Latar luar biru cerah seperti frame gambar */
+  padding: 24px;
+  color: var(--ink-black);
+}
+
+.app-window {
+  max-width: 1200px;
+  min-height: 88vh;
+  margin: 0 auto;
+  background-color: var(--bg-cream);
+  border: 3px solid var(--ink-black);
+  box-shadow: 8px 8px 0px var(--ink-black);
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: var(--sidebar-sage);
+  border-right: 3px solid var(--ink-black);
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.brand-box {
+  background: var(--card-white);
+  border: var(--border-hard);
+  box-shadow: var(--shadow-hard);
+  padding: 10px 14px;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-item {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: transparent;
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-item.active, .nav-item:hover {
+  background-color: var(--ink-black);
+  color: var(--card-white);
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 32px;
+}
+
+h1, h2 {
+  font-family: 'Space Mono', monospace;
+  margin-bottom: 20px;
+}
+
+/* Banner Profil */
+.hero-card {
+  background-color: var(--card-yellow);
+  border: var(--border-hard);
+  box-shadow: var(--shadow-hard);
+  padding: 24px;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.stat-boxes {
+  display: flex;
+  gap: 12px;
+}
+
+.stat-pill {
+  background: var(--bg-cream);
+  border: var(--border-hard);
+  padding: 10px 16px;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+}
+
+/* Grid & Kartu */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.nb-card {
+  background: var(--card-white);
+  border: var(--border-hard);
+  box-shadow: var(--shadow-hard);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.nb-card.purple {
+  background: var(--card-purple);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0 14px;
+  border: var(--border-hard);
+  background: var(--bg-cream);
+  font-family: 'Space Mono', monospace;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: var(--border-hard);
+  box-shadow: 3px 3px 0px var(--ink-black);
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--ink-black);
+}
+
+.btn-dark {
+  background: var(--ink-black);
+  color: var(--card-white);
+}
+
+.btn-light {
+  background: var(--card-white);
+  color: var(--ink-black);
+}
+
+.hidden { display: none !important; }
+
+/* Login Box */
+.login-wrapper {
+  max-width: 420px;
+  margin: 80px auto;
+  background: var(--bg-cream);
+  border: 3px solid var(--ink-black);
+  box-shadow: 8px 8px 0px var(--ink-black);
+  padding: 32px;
+}
